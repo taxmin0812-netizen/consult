@@ -33,13 +33,13 @@ header .wrap{height:50px;display:flex;align-items:center;justify-content:space-b
 .hd-tel svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8}
 main{flex:1;padding:16px 0 14px}
 h1{font-size:23px;font-weight:800;line-height:1.3;letter-spacing:-.03em}
-.me{margin-top:10px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:9px 12px}
-.me img{width:42px;height:42px;border-radius:50%;flex:none;object-fit:cover}
+.me{margin-top:8px;display:flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:7px 12px}
+.me img{width:38px;height:38px;border-radius:50%;flex:none;object-fit:cover}
 .me p{font-size:14px;font-weight:700;line-height:1.35}
 .me p small{display:block;font-size:12px;font-weight:500;color:var(--mute)}
 .card{margin-top:10px;background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 14px 12px}
 .row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.f{margin-bottom:11px;min-width:0}
+.f{margin-bottom:10px;min-width:0}
 .f>label{display:block;font-size:13px;font-weight:700;margin-bottom:5px}
 .opt{font-weight:500;color:var(--mute);font-size:12px}
 input[type=text],input[type=tel]{width:100%;font:inherit;font-size:16px;color:var(--ink);background:#fff;border:1px solid #C9CED6;border-radius:11px;padding:10px 12px;outline:none;transition:border-color .15s}
@@ -55,11 +55,17 @@ legend{font-size:13px;font-weight:700;margin-bottom:5px;padding:0}
 .chips label span{display:flex;align-items:center;justify-content:center;height:36px;padding:0 6px;border:1px solid #C9CED6;border-radius:999px;font-size:13px;font-weight:600;cursor:pointer;background:#fff;white-space:nowrap}
 .chips label input:checked+span{border-color:var(--blue);background:#EEF2FF;color:var(--blue)}
 .chips label input:focus-visible+span{outline:3px solid rgba(37,84,240,.35);outline-offset:2px}
-.agree{display:flex;gap:7px;align-items:flex-start;font-size:13px;font-weight:600;cursor:pointer}
-.agree input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--blue)}
-.more{margin-left:2px;font-size:12px;font-weight:500;color:var(--mute);text-decoration:underline;background:none;border:0;font-family:inherit;cursor:pointer;padding:0}
-.det{display:none;margin:6px 0 0 25px;font-size:12px;color:var(--mute);line-height:1.5}
+.agree{display:flex;gap:8px;align-items:center;font-size:13px;font-weight:600;cursor:pointer;min-height:24px}
+.agree input{appearance:none;-webkit-appearance:none;width:20px;height:20px;flex:none;margin:0;border:1px solid #C9CED6;border-radius:6px;background:#fff center/14px no-repeat;cursor:pointer;transition:background-color .15s,border-color .15s}
+.agree input:checked{background-color:var(--blue);border-color:var(--blue);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E")}
+.agree input:focus-visible{outline:3px solid rgba(37,84,240,.35);outline-offset:2px}
+.agree input[aria-invalid=true]{border-color:var(--warn)}
+.ag-row{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.f>label.agree{display:flex;margin:0}
+.more{flex:none;font-size:12px;font-weight:500;color:var(--mute);text-decoration:underline;background:none;border:0;font-family:inherit;cursor:pointer;padding:0}
+.det{display:none;margin:6px 0 0 28px;font-size:12px;color:var(--mute);line-height:1.5}
 .det.on{display:block}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 button.go{margin-top:2px;width:100%;height:52px;border:0;border-radius:13px;background:var(--blue);color:#fff;font:inherit;font-size:17px;font-weight:800;cursor:pointer;transition:background .15s}
 button.go:hover{background:var(--blue-d)}
@@ -108,6 +114,15 @@ footer a{color:var(--sub)}
           <p class="err" id="tel-e">휴대폰 번호를 확인해 주세요.</p>
         </div>
       </div>
+      <fieldset class="f" id="biz-f" aria-describedby="biz-e">
+        <legend>사업자 종류</legend>
+        <div class="chips">
+          <label><input type="radio" name="biz" value="개인사업자"><span>개인사업자</span></label>
+          <label><input type="radio" name="biz" value="법인사업자"><span>법인사업자</span></label>
+          <label><input type="radio" name="biz" value="개업 준비"><span>개업 준비</span></label>
+        </div>
+        <p class="err" id="biz-e">사업자 종류를 골라 주세요.</p>
+      </fieldset>
       <fieldset class="f">
         <legend>통화 편한 시간 <span class="opt">(선택)</span></legend>
         <div class="chips">
@@ -118,14 +133,16 @@ footer a{color:var(--sub)}
         </div>
       </fieldset>
       <div class="f">
-        <label for="msg">궁금한 것 <span class="opt">(선택)</span></label>
-        <input id="msg" name="msg" type="text" maxlength="200" placeholder="예: 간이과세가 나은지 궁금해요">
+        <label for="msg" class="sr">궁금한 것 (선택)</label>
+        <input id="msg" name="msg" type="text" maxlength="200" placeholder="궁금한 것 (선택) 예: 간이과세가 나을까요?">
       </div>
       <div class="hp" aria-hidden="true"><label>비워 두세요 <input id="hp" type="text" tabindex="-1" autocomplete="off"></label></div>
       <div class="f">
-        <label class="agree"><input id="ag" type="checkbox" aria-describedby="ag-e det"><span>상담 연락을 위한 개인정보 수집·이용 동의 (필수)</span></label>
-        <button type="button" class="more" id="more" aria-expanded="false" aria-controls="det" style="margin-left:25px">자세히</button>
-        <p class="det" id="det">받는 것: 이름·휴대폰 번호·통화 편한 시간·궁금한 것 · 쓰는 곳: 세무 상담 연락 · 보관: 마지막 상담일부터 1년 · 맡기는 곳: 구글(Google LLC, 미국) 스프레드시트·메일·캘린더. 동의하지 않으셔도 카카오톡·전화로 똑같이 상담받으실 수 있어요. <a href="privacy.html">개인정보처리방침</a></p>
+        <div class="ag-row">
+          <label class="agree"><input id="ag" type="checkbox" aria-describedby="ag-e det"><span>개인정보 수집·이용 동의 (필수)</span></label>
+          <button type="button" class="more" id="more" aria-expanded="false" aria-controls="det">자세히</button>
+        </div>
+        <p class="det" id="det">받는 것: 이름·휴대폰 번호·사업자 종류·통화 편한 시간·궁금한 것 · 쓰는 곳: 세무 상담 연락 · 보관: 마지막 상담일부터 1년 · 맡기는 곳: 구글(Google LLC, 미국) 스프레드시트·메일·캘린더. 동의하지 않으셔도 카카오톡·전화로 똑같이 상담받으실 수 있어요. <a href="privacy.html">개인정보처리방침</a></p>
         <p class="err" id="ag-e">동의(필수)에 체크해 주세요.</p>
       </div>
       <button class="go" type="submit" id="go">전화 상담 신청</button>
@@ -169,12 +186,15 @@ footer a{color:var(--sub)}
   $('more').addEventListener('click', function () { var on = $('det').classList.toggle('on'); this.setAttribute('aria-expanded', on); this.textContent = on ? '접기' : '자세히'; });
   function mark(el, errId, bad) { el.setAttribute('aria-invalid', bad ? 'true' : 'false'); $(errId).classList.toggle('on', bad); }
   ['nm', 'tel'].forEach(function (id) { $(id).addEventListener('input', function () { if ($(id).getAttribute('aria-invalid') === 'true') check(); }); });
-  $('ag').addEventListener('change', function () { if ($('ag').checked) $('ag-e').classList.remove('on'); });
+  $('ag').addEventListener('change', function () { if ($('ag').checked) { $('ag-e').classList.remove('on'); $('ag').setAttribute('aria-invalid', 'false'); } });
+  [].forEach.call(document.querySelectorAll('input[name=biz]'), function (r) { r.addEventListener('change', function () { $('biz-e').classList.remove('on'); }); });
 
   function check() {
     var bad = [];
     var n = $('nm').value.trim(); mark($('nm'), 'nm-e', !n); if (!n) bad.push($('nm'));
     var t = okTel(tel.value); mark(tel, 'tel-e', !t); if (!t) bad.push(tel);
+    var b = document.querySelector('input[name=biz]:checked'); $('biz-e').classList.toggle('on', !b); if (!b) bad.push(document.querySelector('input[name=biz]'));
+    $('ag').setAttribute('aria-invalid', $('ag').checked ? 'false' : 'true');
     $('ag-e').classList.toggle('on', !$('ag').checked); if (!$('ag').checked) bad.push($('ag'));
     return bad;
   }
@@ -190,7 +210,7 @@ footer a{color:var(--sub)}
     var phone = pretty(digitsOf(tel.value)), q = $('msg').value.trim();
     var data = {   // 칸 이름 = 랜딩 접수와 같은 시트 열
       type: 'lead', '요청': '전화 상담 예약', '이름': $('nm').value.trim(), '연락처': phone, '통화 편한 시간': when,
-      '업종': '-', '남기실 말씀': (q ? '문의: ' + q + ' · ' : '') + '유튜브 상담 폼(대표세무사 직접 통화 안내)',
+      '업종': (document.querySelector('input[name=biz]:checked') || {}).value || '-', '남기실 말씀': (q ? '문의: ' + q + ' · ' : '') + '유튜브 상담 폼(대표세무사 직접 통화 안내)',
       '작년 매출': '-', '직원(4대보험)': '-', '추천 요금제': '-', '예상 기장료': '-',
       '들어온 곳': '유튜브 채널(@taxminkr) 상담 폼', '광고': '-', '캠페인': '-', '시안': 'yt-consult',
       '개인정보 수집·이용 동의': '동의함', '_honey': $('hp').value
