@@ -3,40 +3,40 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>전화 상담 신청 | 세무사 이민기 │ 택스민</title>
+<title>전화 상담 신청 | 세무회계 민</title>
 <meta name="description" content="전화 상담은 대표세무사 이민기가 직접 합니다. 이름과 휴대폰 번호만 남겨 주세요.">
-<meta name="theme-color" content="#ffffff">
-<meta property="og:title" content="전화 상담 신청 | 세무사 이민기 │ 택스민">
+<meta name="theme-color" content="#0B1530">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="전화 상담 신청 | 세무회계 민">
 <meta property="og:description" content="전화 상담은 대표세무사가 직접 합니다. 이름과 번호만 남겨 주세요.">
-<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;800&display=swap">
+<meta property="og:image" content="https://taxmin.kr/assets/og-v2.jpg">
+<link rel="icon" href="img/min-favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
-<!-- 유튜브 채널(@taxminkr) 전화 상담 신청 폼(2026-12-01). 디자인은 택스민 랜딩을 따르되 그 주소는 어디에도 넣지 않는다(사용자 지시).
-     접수는 랜딩과 같은 구글 Apps Script('택스민 광고 예약 접수') → 같은 시트 '신청' 탭 · 메일 · 캘린더(접수 즉시 + 1시간 전 알림). '시안' 칸 = yt-consult 로 구분.
-     12/1 사용자: 휴대폰 한 화면 · '대표세무사인 제가 직접' 문구 · 사업자 종류(개인/법인) ·
-     "네모네모병 고치라고 했잖아, 버튼 마구 만들지 마" → 카드·상자·알약 단추 없앰(흰 바탕 + 가는 선, 단추는 '신청' 하나) ·
-     "칸 규격 맞춰" → 모든 칸 = 이름표 13px 한 줄 + 높이 44px 줄(밑줄 1.5px), 칸 사이 14px 로 통일. -->
+<!-- (깃허브 사본: 원본은 OneDrive 세무회계민 홈페이지\consult.html — taxmin.kr 에 올라가기 전까지 쓰는 판) 유튜브 「세무사 이민기 │ 택스민」 전화 상담 신청 폼(2026-12-01). 사용자: taxmin.kr 에 붙일 것 → 모양을 홈페이지(남색 첫 화면·m✓ 세무회계 민 로고)에 맞춤.
+     접수는 택스민 랜딩과 같은 구글 Apps Script('택스민 광고 예약 접수') → 같은 시트 '신청' 탭·메일·캘린더(접수 즉시 + 1시간 전 알림), '시안' 칸 = yt-consult.
+     ※ 홈페이지 상담 신청서(apply.php, 국내 메일)와 달리 구글(미국)로 감 → 안내는 privacy.html 따로. 홈페이지 처리방침(privacy.html)에도 이 폼을 넣어야 함(대표님 확인).
+     규칙: 상자·알약 단추 없음(네모 지양), 칸 = 이름표 13px + 44px 밑줄 줄, 단추는 '신청' 하나, 휴대폰 375×667 한 화면. -->
 <style>
-:root{--blue:#2554F0;--blue-d:#1D3FE6;--ink:#020617;--sub:#5B6270;--mute:#646B77;--line:#E6E8EC;--rule:#C9CED6;--warn:#E5484D;
-  --row:44px;--gap:14px;
-  --font:"Pretendard Variable",Pretendard,"Apple SD Gothic Neo",system-ui,sans-serif}
+:root{--ink:#0B1530;--blue:#2554F0;--blue-d:#1C43D1;--sub:#3C4864;--mute:#6B7690;--line:#E5EAF2;--rule:#C9D1DE;--warn:#E5484D;
+  --row:44px;--gap:14px;--font:'Pretendard Variable',Pretendard,-apple-system,"Apple SD Gothic Neo",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{-webkit-text-size-adjust:100%}
 body{font-family:var(--font);color:var(--ink);background:#fff;letter-spacing:-.02em;word-break:keep-all;line-height:1.45;min-height:100vh;min-height:100dvh;display:flex;flex-direction:column}
 a{color:inherit}
 .wrap{max-width:440px;margin:0 auto;padding:0 20px}
-header .wrap{height:52px;display:flex;align-items:center;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:19px;letter-spacing:-.01em}
-.logo::before{content:"";width:24px;height:24px;background:url(img/logo_t.svg) center/contain no-repeat}
-.logo b{font-weight:800}.logo b span{font-weight:300}
-main{flex:1;padding:16px 0 12px}
-h1{font-size:26px;font-weight:800;line-height:1.28;letter-spacing:-.035em}
-.me{margin-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+/* 위 남색 띠 = 홈페이지 첫 화면 */
+.top{background:#0B1530;color:#fff;padding-bottom:16px}
+.hd{height:52px;display:flex;align-items:center}
+.brand{display:flex;align-items:center;gap:8px;text-decoration:none;--mk:#fff;--mc:#7FA3FF;--wa:#fff;--wb:#9DB8FF}
+.brand-ic{width:37px;height:22px}
+.brand-wm2{width:100.5px;height:22px}
+h1{margin-top:10px;font-size:26px;font-weight:800;line-height:1.28;letter-spacing:-.035em}
+h1 em{font-style:normal;color:#9DB8FF}
+.me{margin-top:12px;display:flex;align-items:center;gap:10px}
 .me img{width:36px;height:36px;border-radius:50%;flex:none;object-fit:cover}
-.me p{font-size:min(15px,3.9vw);font-weight:700;line-height:1.35;white-space:nowrap}
-/* 칸 규격: 이름표 한 줄 + 44px 줄(밑줄) — 입력칸·고르기·동의 모두 같음 */
+.me p{font-size:min(15px,3.9vw);font-weight:600;line-height:1.35;white-space:nowrap;color:rgba(255,255,255,.92)}
+main{flex:1;padding:2px 0 12px}
+/* 칸 규격: 이름표 한 줄 + 44px 줄(밑줄) */
 .f{margin-top:var(--gap);min-width:0;border:0}
 .lb{display:block;font-size:13px;font-weight:600;color:var(--sub);line-height:18px;padding:0}
 .opt{font-weight:500;color:var(--mute)}
@@ -44,7 +44,7 @@ h1{font-size:26px;font-weight:800;line-height:1.28;letter-spacing:-.035em}
 .ln:focus-within{border-bottom-color:var(--blue)}
 .ln.bad{border-bottom-color:var(--warn)}
 .ln input[type=text],.ln input[type=tel]{width:100%;height:100%;font:inherit;font-size:17px;font-weight:600;color:var(--ink);background:transparent;border:0;border-radius:0;padding:0;outline:none}
-.ln input::placeholder{color:#A9AFB9;font-weight:500}
+.ln input::placeholder{color:#A6AFC0;font-weight:500}
 .ln.radios{gap:24px}
 .ln.radios label,.agree{display:flex;align-items:center;gap:8px;font-size:16px;font-weight:600;cursor:pointer}
 .ln input[type=radio],.ln input[type=checkbox]{width:18px;height:18px;margin:0;flex:none;accent-color:var(--blue)}
@@ -65,29 +65,29 @@ button.go[disabled]{opacity:.6;cursor:wait}
 .alt{margin-top:14px;text-align:center;font-size:14px;color:var(--mute)}
 .alt a{color:var(--ink);font-weight:600;text-underline-offset:3px}
 .alt i{display:inline-block;width:1px;height:11px;background:var(--rule);margin:0 12px;vertical-align:-1px}
-.done{display:none;padding:34px 0 10px}
+.done{display:none;padding:30px 0 10px}
 .done.on{display:block}
 .done h2{font-size:22px;font-weight:800}
-.done h2::before{content:"";display:block;width:36px;height:36px;margin-bottom:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232FBF71' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
+.done h2::before{content:"";display:block;width:36px;height:36px;margin-bottom:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%2312B886' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/contain no-repeat}
 .done p{margin-top:8px;font-size:15px;color:var(--sub)}
 footer{font-size:11px;color:var(--mute);padding:12px 0 calc(12px + env(safe-area-inset-bottom));line-height:1.6;border-top:1px solid var(--line)}
 footer a{color:var(--sub)}
-@media (min-width:600px){main{padding-top:56px}h1{font-size:30px}}
+@media (min-width:600px){.top{padding-bottom:28px}h1{margin-top:28px;font-size:32px}.brand-ic{width:44px;height:26px}.brand-wm2{width:118.8px;height:26px}.hd{height:64px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
-<header><div class="wrap">
-  <span class="logo" aria-label="TAXMIN"><b>TAX<span>MIN</span></b></span>
-</div></header>
-
-<main><div class="wrap">
-  <h1>세금 고민,<br>전화로 물어보세요.</h1>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="tm-symbol" viewBox="18 52 170 100"><path d="M36 134V94a24 24 0 0 1 48 0v40M84 94c0-13 10.5-21 23-21c8 0 13.5 4 19 9.5L141 97" fill="none" style="stroke:var(--mk,#0E2139)" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/><path d="M136 129L170 95" fill="none" style="stroke:var(--mc,#3673F7)" stroke-width="26" stroke-linecap="round"/></symbol><symbol id="min-wm" viewBox="0 0 923 202"><path style="fill:var(--wa,#0E2139)" fill-rule="evenodd" d="M132 13 153 13 153 183 132 183 132 182 131 182 131 14ZM426 13 428 13 428 15 430 17 430 20 431 20 431 22 433 24 433 27 434 27 431 30 429 30 429 31 426 31 426 32 423 32 423 33 413 34 413 35 381 35 381 17 413 17 413 16 423 15 423 14 426 14ZM475 13 497 13 497 183 475 183 475 141 471 145 466 147 465 149 460 150 458 152 449 153 449 154 349 154 349 135 397 135 397 123 382 119 379 116 377 116 376 114 374 114 369 109 369 107 367 106 366 101 365 101 365 89 366 89 366 86 369 83 369 81 373 77 375 77 377 74 379 74 379 73 381 73 385 70 391 69 391 68 403 67 403 66 420 67 420 68 425 68 425 69 428 69 428 70 431 70 431 71 435 72 436 74 438 74 439 76 441 76 445 80 445 82 447 83 447 85 449 87 449 91 450 91 450 99 449 99 449 103 448 103 447 107 439 115 437 115 436 117 434 117 430 120 427 120 427 121 418 122 418 124 417 124 417 135 448 135 448 134 453 134 453 133 462 131 465 128 467 128 468 126 470 126 471 124 473 124 475 122ZM653 13 675 13 675 182 674 182 674 183 653 183ZM98 14 118 14 119 15 119 179 97 179 97 77 75 77 75 57 97 57 97 15ZM620 14 640 14 641 15 641 178 640 179 619 179 619 92 601 92 601 141 579 141 579 41 526 41 526 22 585 22 590 27 600 36 600 39 619 39 619 15ZM196 16 313 16 314 17 314 92 211 92 204 86 196 77ZM34 18 56 18 56 59 57 59 57 68 58 68 60 83 61 83 61 86 62 86 62 89 63 89 63 92 64 92 65 96 67 97 68 101 73 106 73 108 77 111 77 113 82 118 84 118 88 123 91 124 91 126 77 140 75 140 56 122 56 120 53 118 53 116 51 115 51 113 49 112 49 110 46 106 46 104 44 103 42 110 40 111 39 115 37 116 37 118 35 119 35 121 33 122 31 127 27 130 27 132 14 145 12 145 10 142 8 142 7 140 5 140 4 138 2 138 0 136 0 127 11 117 11 115 17 109 17 107 19 106 21 100 23 99 23 97 25 95 25 92 26 92 26 90 28 88 28 85 29 85 29 82 30 82 30 78 31 78 31 74 32 74 32 68 33 68 33 55 34 55ZM217 35 217 73 218 74 292 74 292 35ZM356 43 456 43 457 44 457 61 356 61ZM601 58 601 73 619 73 619 58ZM400 84 400 85 396 85 396 86 394 86 394 87 392 87 388 90 388 92 387 92 388 100 391 101 394 104 397 104 397 105 413 106 413 105 421 104 421 103 423 103 427 100 427 98 428 98 427 90 424 87 416 85 416 84ZM175 109 335 109 336 110 336 128 268 128 268 129 267 129 267 185 246 185 246 128 175 128Z"/><path style="fill:var(--wb,#2554F0)" fill-rule="evenodd" d="M893 0 919 0 920 1 920 144 919 145 893 145ZM760 9 861 9 861 106 860 107 781 107 781 106 777 106 776 104 774 104 769 97 760 89 760 85 759 85 759 10ZM785 32 785 83 786 84 834 84 835 83 835 32ZM780 127 806 127 806 179 922 179 923 180 923 202 799 202 799 201 795 200 790 195 782 187 782 185 780 183Z"/></symbol></svg>
+<div class="top"><div class="wrap">
+  <div class="hd"><a class="brand" href="https://taxmin.kr" aria-label="세무회계 민 홈"><svg class="brand-ic" aria-hidden="true"><use href="#tm-symbol"/></svg><svg class="brand-wm2" viewBox="0 0 923 202" aria-hidden="true"><use href="#min-wm"/></svg></a></div>
+  <h1>세금 고민,<br><em>전화로</em> 물어보세요.</h1>
   <div class="me">
-    <img src="img/minki.jpg" alt="대표세무사 이민기" width="36" height="36">
+    <img src="img/consult-lee.jpg" alt="대표세무사 이민기" width="36" height="36">
     <p>전화 상담은 대표세무사인 제가 직접 합니다.</p>
   </div>
+</div></div>
 
+<main><div class="wrap">
   <form id="fm" novalidate>
     <div class="f">
       <label class="lb" for="nm">이름 또는 상호</label>
@@ -118,7 +118,7 @@ footer a{color:var(--sub)}
         <label class="agree"><input id="ag" type="checkbox" aria-describedby="ag-e det">개인정보 수집·이용 동의 (필수)</label>
         <button type="button" class="more" id="more" aria-expanded="false" aria-controls="det">자세히</button>
       </div>
-      <p class="det" id="det">받는 것: 이름·휴대폰 번호·사업자 종류·궁금한 것 · 쓰는 곳: 세무 상담 연락 · 보관: 마지막 상담일부터 1년 · 맡기는 곳: 구글(Google LLC, 미국) 스프레드시트·메일·캘린더. 동의하지 않으셔도 카카오톡·전화로 똑같이 상담받으실 수 있어요. <a href="privacy.html">개인정보처리방침</a></p>
+      <p class="det" id="det">받는 것: 이름·휴대폰 번호·사업자 종류·궁금한 것 · 쓰는 곳: 세무 상담 연락 · 보관: 마지막 상담일부터 1년 · 맡기는 곳: 구글(Google LLC, 미국) 스프레드시트·메일·캘린더. 동의하지 않으셔도 카카오톡·전화로 똑같이 상담받으실 수 있어요. <a href="privacy.html">이 신청서의 개인정보 처리 안내</a></p>
       <p class="err" id="ag-e">동의(필수)에 체크해 주세요.</p>
     </div>
     <button class="go" type="submit" id="go">전화 상담 신청</button>
@@ -130,17 +130,17 @@ footer a{color:var(--sub)}
     <p id="done-t">평일 10:00~17:30 사이에 제가 직접 전화드릴게요.</p>
   </div>
 
-  <p class="alt"><a href="https://pf.kakao.com/_Mxojqs/chat" target="_blank" rel="noopener">카톡으로 물어보기</a><i></i><a href="tel:050714286446">바로 전화하기</a></p>
+  <p class="alt"><a href="https://pf.kakao.com/_Mxojqs/chat" target="_blank" rel="noopener">카톡으로 물어보기</a><i></i><a href="tel:0507-1428-6446">바로 전화하기</a></p>
 </div></main>
 
 <footer><div class="wrap">
-  세무회계 민 · 대표세무사 이민기 · 사업자등록번호 546-54-00533 · <a href="privacy.html">개인정보처리방침</a>
+  세무회계 민 · 대표세무사 이민기 · 사업자등록번호 546-54-00533 · <a href="privacy.html">개인정보 처리 안내</a>
 </div></footer>
 
 <script>
 (function () {
   'use strict';
-  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxk6_zDmGd_aj9bfhUwitYn-3rVxdYVI9JQ9tuUpjGZn5TlRgt86-tV7uZ88HVkZmpt4A/exec';   // 랜딩과 같은 접수처
+  var ENDPOINT = 'https://script.google.com/macros/s/AKfycbxk6_zDmGd_aj9bfhUwitYn-3rVxdYVI9JQ9tuUpjGZn5TlRgt86-tV7uZ88HVkZmpt4A/exec';   // 택스민 랜딩과 같은 접수처
   var OTHER = '카톡이나 전화(0507-1428-6446)로 연락 주세요.';
   var $ = function (id) { return document.getElementById(id); };
   function digitsOf(t) { var d = String(t || '').replace(/\D/g, ''); return /^8210/.test(d) ? '0' + d.slice(2) : d; }
@@ -182,11 +182,11 @@ footer a{color:var(--sub)}
     if (bad.length) { bad[0].focus(); return; }
     if (navigator.onLine === false) return fail('인터넷이 끊겨 있어요. 연결을 확인하고 다시 눌러 주세요.');
     var phone = pretty(digitsOf(tel.value)), q = $('msg').value.trim();
-    var data = {   // 칸 이름 = 랜딩 접수와 같은 시트 열
+    var data = {   // 칸 이름 = 택스민 랜딩 접수와 같은 시트 열
       type: 'lead', '요청': '전화 상담 예약', '이름': $('nm').value.trim(), '연락처': phone, '통화 편한 시간': '언제든',
       '업종': biz(), '남기실 말씀': (q ? '문의: ' + q + ' · ' : '') + '유튜브 상담 폼(대표세무사 직접 통화 안내)',
       '작년 매출': '-', '직원(4대보험)': '-', '추천 요금제': '-', '예상 기장료': '-',
-      '들어온 곳': '유튜브 채널(@taxminkr) 상담 폼', '광고': '-', '캠페인': '-', '시안': 'yt-consult',
+      '들어온 곳': '유튜브 채널(@taxminkr) 상담 폼 · ' + location.hostname, '광고': '-', '캠페인': '-', '시안': 'yt-consult',
       '개인정보 수집·이용 동의': '동의함', '_honey': $('hp').value
     };
     busy = true; $('go').disabled = true; $('go').textContent = '보내는 중…';
