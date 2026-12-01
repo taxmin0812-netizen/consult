@@ -31,13 +31,11 @@ header .wrap{height:52px;display:flex;align-items:center;justify-content:space-b
 .logo{display:flex;align-items:center;gap:8px;font-family:Manrope,sans-serif;font-size:19px;letter-spacing:-.01em}
 .logo::before{content:"";width:24px;height:24px;background:url(img/logo_t.svg) center/contain no-repeat}
 .logo b{font-weight:800}.logo b span{font-weight:300}
-.hd-tel{font-size:14px;font-weight:600;color:var(--sub);text-decoration:none}
 main{flex:1;padding:16px 0 12px}
 h1{font-size:26px;font-weight:800;line-height:1.28;letter-spacing:-.035em}
-.me{margin-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:12px}
-.me img{width:44px;height:44px;border-radius:50%;flex:none;object-fit:cover}
-.me p{font-size:15px;font-weight:700;line-height:1.35}
-.me small{font-size:12px;font-weight:500;color:var(--mute);margin-left:4px}
+.me{margin-top:12px;padding-bottom:12px;border-bottom:1px solid var(--line);display:flex;align-items:center;gap:10px}
+.me img{width:36px;height:36px;border-radius:50%;flex:none;object-fit:cover}
+.me p{font-size:min(15px,3.9vw);font-weight:700;line-height:1.35;white-space:nowrap}
 /* 칸 규격: 이름표 한 줄 + 44px 줄(밑줄) — 입력칸·고르기·동의 모두 같음 */
 .f{margin-top:var(--gap);min-width:0;border:0}
 .lb{display:block;font-size:13px;font-weight:600;color:var(--sub);line-height:18px;padding:0}
@@ -81,14 +79,13 @@ footer a{color:var(--sub)}
 <body>
 <header><div class="wrap">
   <span class="logo" aria-label="TAXMIN"><b>TAX<span>MIN</span></b></span>
-  <a class="hd-tel" href="tel:050714286446">0507-1428-6446</a>
 </div></header>
 
 <main><div class="wrap">
   <h1>세금 고민,<br>전화로 물어보세요.</h1>
   <div class="me">
-    <img src="img/minki.jpg" alt="대표세무사 이민기" width="44" height="44">
-    <p>전화 상담은 대표세무사인<br>제가 직접 합니다. <small>대표세무사 이민기</small></p>
+    <img src="img/minki.jpg" alt="대표세무사 이민기" width="36" height="36">
+    <p>전화 상담은 대표세무사인 제가 직접 합니다.</p>
   </div>
 
   <form id="fm" novalidate>
